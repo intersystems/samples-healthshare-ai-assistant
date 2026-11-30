@@ -10,9 +10,17 @@ Execute:Namespace="<MODULE-NAMESPACE-UPPERCASE>",ClassName="%pkg.isc.rest.action
 
 # Add package mapping to HSSYS to support net new dependency code
 
+CreateMapPackage:Namespace="HSSYS",Name="%pkg.isc.changecontrol",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
+
 CreateMapPackage:Namespace="HSSYS",Name="%pkg.isc.changehistory",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
 
 CreateMapPackage:Namespace="HSSYS",Name="HS.HC.ChangeHistory",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
+
+CreateMapPackage:Namespace="HSSYS",Name="HS.HC.ChangeControl",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
+
+CreateMapPackage:Namespace="HSSYS",Name="HS.HC.DataType",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
+
+CreateMapPackage:Namespace="HSSYS",Name="HS.HC.SystemConfig",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
 
 
 
@@ -25,4 +33,3 @@ Execute:Namespace="<MODULE-NAMESPACE-UPPERCASE>",ClassName="%IPM.Main",MethodNam
 # Run module specific configurations - this is typically installer code
 
 Execute:Namespace="<MODULE-NAMESPACE-UPPERCASE>",ClassName="%IPM.Main",MethodName="Shell",Arg1="healthshare_ai_assistant UpgradeComponent -verbose"
-
