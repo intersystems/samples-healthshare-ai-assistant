@@ -54,25 +54,29 @@ Execute:Namespace="<MODULE-NAMESPACE-UPPERCASE>",ClassName="%IPM.Main",MethodNam
 
 # Add package/routine mapping to HSSYS to support auth and config code
 
-CreateMapPackage:Namespace="HSSYS",Name="HS.HC.SystemConfig",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
+CreateMapPackage:Namespace="HSSYS",Name="%pkg.isc.changecontrol",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
+
+CreateMapPackage:Namespace="HSSYS",Name="%pkg.isc.changehistory",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
+
+CreateMapPackage:Namespace="HSSYS",Name="HS.Auth.Client.Custom",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
 
 CreateMapPackage:Namespace="HSSYS",Name="HS.ClientAPI",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
 
+CreateMapPackage:Namespace="HSSYS",Name="HS.HC.ChangeControl",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
+
+CreateMapPackage:Namespace="HSSYS",Name="HS.HC.ChangeHistory",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
+
 CreateMapPackage:Namespace="HSSYS",Name="HS.HC.ClientAPI",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
+
+CreateMapPackage:Namespace="HSSYS",Name="HS.HC.DataType",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
+
+CreateMapPackage:Namespace="HSSYS",Name="HS.HC.SystemConfig",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
 
 CreateMapPackage:Namespace="HSSYS",Name="HS.OAuth2",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
 
 CreateMapPackage:Namespace="HSSYS",Name="HS.Registry",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
 
-CreateMapPackage:Namespace="HSSYS",Name="HS.Auth.Client.Custom",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
-
 CreateMapPackage:Namespace="HSSYS",Name="HSMOD.SAML.Common",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
-
-CreateMapPackage:Namespace="HSSYS",Name="%pkg.isc.changehistory",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
-
-CreateMapPackage:Namespace="HSSYS",Name="HS.HC.ChangeHistory",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
-
-CreateMapPackage:Namespace="HSSYS",Name="HS.HC.ChangeControl",Database=<MODULE-NAMESPACE-UPPERCASE>-SOURCE
 
 
 
@@ -135,4 +139,3 @@ Execute:Namespace="<MODULE-NAMESPACE-UPPERCASE>",ClassName="%IPM.Main",MethodNam
 # (ONLY required if UCR version <= 24.2) Add a config entry to enable OAuth login
 
 Execute:Namespace="HSSYS",ClassName="HS.Registry.Config",MethodName="AddNewKey",Arg1="\SSO\OAuthLoginEnabled",Arg2=1
-
